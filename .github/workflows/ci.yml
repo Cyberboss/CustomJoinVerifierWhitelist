@@ -84,7 +84,7 @@ jobs:
           subject-path: 'publish/${{ steps.find_file.outputs.filename }}.dll'
 
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           tag_name: v${{  steps.get_version.outputs.version }}
